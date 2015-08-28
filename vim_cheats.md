@@ -1,8 +1,8 @@
-vim is not remembering last position
+[back](https://github.com/Retiebralanak/otrs4/wiki)
 
-http://askubuntu.com/questions/223018/vim-is-not-remembering-last-position
+**vim is not remembering last position**
 
-
+[source link](http://askubuntu.com/questions/223018/vim-is-not-remembering-last-position)
 
     Resolved it :
     /etc/vim/vimrc
@@ -16,3 +16,5 @@ http://askubuntu.com/questions/223018/vim-is-not-remembering-last-position
     endif
 
     (Infact, you can refer to /usr/share/vim/vim73/vimrc_example.vim also)
+
+[back](https://github.com/Retiebralanak/otrs4/wiki)
